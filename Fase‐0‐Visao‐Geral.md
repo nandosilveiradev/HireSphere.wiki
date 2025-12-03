@@ -1,3 +1,4 @@
+## Fase 0. 📘 Visão Geral
 # 👋 Bem-vindo ao Wiki do HireSphere
 
 Este espaço documenta todas as decisões técnicas, funcionais e estratégicas do projeto HireSphere — uma plataforma de vagas e avaliações voltada para profissionais de tecnologia.
