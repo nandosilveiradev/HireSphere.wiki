@@ -26,7 +26,7 @@ Este Wiki organiza todas as fases e documentação do projeto HireSphere.
 ---
 
 ## 🧠 Convenções e Cultura
-- [Branches e Commits](https://github.com/nandosilveiradev/HireSphere/wiki/Convencoes-de-Branches-e-Commits)
+- [Branches e Commits](https://github.com/nandosilveiradev/HireSphere/wiki/Manual_de_Branch_e_Commits)
 - [Estilo de Código](https://github.com/nandosilveiradev/HireSphere/wiki/Estilo-de-Codigo)
 - [Boas Práticas de Desenvolvimento](https://github.com/nandosilveiradev/HireSphere/wiki/Boas-Praticas)
 
