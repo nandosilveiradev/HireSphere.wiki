@@ -5,11 +5,13 @@ Este Wiki organiza todas as fases e documentação do projeto HireSphere.
 ---
 
 ## 📅 Roadmap por Fases
-- [Fase 000. 📘 Visão Geral](https://github.com/nandosilveiradev/HireSphere/wiki/Fase-000-Visao-Geral)
-- [Fase 001. 🚀 MVP](https://github.com/nandosilveiradev/HireSphere/wiki/Fase-001-MVP)
-- [Fase 002. 🌱 Crescimento](https://github.com/nandosilveiradev/HireSphere/wiki/Fase-002-Crescimento)
-- [Fase 003. 💎 Premium](https://github.com/nandosilveiradev/HireSphere/wiki/Fase-003-Premium)
-- [Fase 004. 🌍 Expansão](https://github.com/nandosilveiradev/HireSphere/wiki/Fase-004-Expansao)
+
+- [Fase 000. 📘 Visão Geral](https://github.com/nandosilveiradev/HireSphere/wiki/Fase_000_Visao_Geral)
+- [Fase 001. 🚀 MVP](https://github.com/nandosilveiradev/HireSphere/wiki/Fase_001_MVP)
+- [Fase 002. 🌱 Crescimento](https://github.com/nandosilveiradev/HireSphere/wiki/Fase_002_Crescimento)
+- [Fase 003. 💎 Premium](https://github.com/nandosilveiradev/HireSphere/wiki/Fase_003_Premium)
+- [Fase 004. 🌍 Expansão](https://github.com/nandosilveiradev/HireSphere/wiki/Fase_004_Expans%C3%A3o)
+
 
 ---
 
