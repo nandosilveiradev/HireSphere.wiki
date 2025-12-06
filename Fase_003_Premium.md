@@ -5,6 +5,14 @@
 **Fim:** 29/02/2026  
 
 ---
+### 🧪 Testes e Garantia de Qualidade
+- **Segurança:** autenticação OAuth, permissões premium, proteção contra SQL Injection/XSS.
+- **Integração com pagamentos:** sandbox Stripe/PayPal.
+- **Ferramentas:** OWASP ZAP, Jest, Cypress.
+- **Checklist:**
+  - Testar assinatura premium de usuários.
+  - Testar plano premium de empresas.
+  - Validar relatórios avançados e alertas exclusivos.
 
 ## 📋 Checklist de Sub-issues
 
