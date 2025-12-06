@@ -6,15 +6,6 @@
 
 ---
 
-### 🧪 Testes e Garantia de Qualidade
-- **Unitários:** validação de senha, cadastro de usuários, criação de vagas.
-- **Integração:** endpoints de autenticação e banco de dados.
-- **Ferramentas:** Jest, Supertest, React Testing Library.
-- **Checklist:**
-  - Testar fluxo de login/logout.
-  - Testar criação de vaga e candidatura.
-  - Validar migrations e seeds iniciais.
-
 
 ## 📋 Checklist de Sub-issues
 
@@ -52,6 +43,17 @@
 - [ ] Documentar instruções de uso no Wiki (subir com `docker-compose up`)  
 
 ---
+
+
+### 🧪 Testes e Garantia de Qualidade
+- **Unitários:** validação de senha, cadastro de usuários, criação de vagas.
+- **Integração:** endpoints de autenticação e banco de dados.
+- **Ferramentas:** Jest, Supertest, React Testing Library.
+- **Checklist:**
+  - Testar fluxo de login/logout.
+  - Testar criação de vaga e candidatura.
+  - Validar migrations e seeds iniciais.
+
 
 ## 📊 Progresso  
 **Sub-issues concluídos:** 0/19  
