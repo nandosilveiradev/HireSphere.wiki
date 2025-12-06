@@ -5,15 +5,6 @@
 **Fim:** 31/03/2026  
 
 ---
-### 🧪 Testes e Garantia de Qualidade
-- **Internacionalização (i18n):** traduções, formatos de data/hora.
-- **Escalabilidade global:** replicação de banco, deploy multi-região.
-- **CDN e latência:** medir tempo de resposta em diferentes regiões.
-- **Ferramentas:** Playwright, k6, Grafana/Prometheus.
-- **Checklist:**
-  - Testar suporte multilingue (PT-BR, EN, ES).
-  - Validar deploy em múltiplas regiões.
-  - Testar replicação global do banco.
 
 ## 📋 Checklist de Sub-issues
 
@@ -34,6 +25,17 @@
 ### 🔹 Infra local com Docker  
 - [ ] Documentar setup para ambientes multilíngues  
 - [ ] Configurar testes de carga e stress com containers  
+
+---
+### 🧪 Testes e Garantia de Qualidade
+- **Internacionalização (i18n):** traduções, formatos de data/hora.
+- **Escalabilidade global:** replicação de banco, deploy multi-região.
+- **CDN e latência:** medir tempo de resposta em diferentes regiões.
+- **Ferramentas:** Playwright, k6, Grafana/Prometheus.
+- **Checklist:**
+  - Testar suporte multilingue (PT-BR, EN, ES).
+  - Validar deploy em múltiplas regiões.
+  - Testar replicação global do banco.
 
 ---
 
