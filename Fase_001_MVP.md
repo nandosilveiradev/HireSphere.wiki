@@ -54,6 +54,7 @@
   - Testar criação de vaga e candidatura.
   - Validar migrations e seeds iniciais.
 
+---
 
 ## 📊 Progresso  
 **Sub-issues concluídos:** 0/19  
