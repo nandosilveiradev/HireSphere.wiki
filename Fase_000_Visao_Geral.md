@@ -56,7 +56,7 @@ Este espaço documenta todas as decisões técnicas, funcionais e estratégicas 
 
 ## 🛠️ Links Úteis
 
-- [Repositório principal](https://github.com/nandosilveiradev/hire-sphere)  
+- [Repositório principal](https://github.com/nandosilveiradev/hiresphere)  
 - [Projeto no GitHub](https://github.com/users/nandosilveiradev/projects/1)  
 - [Board Kanban](https://github.com/users/nandosilveiradev/projects/1/views/1)  
 - [Timeline](https://github.com/users/nandosilveiradev/projects/1/views/4)
