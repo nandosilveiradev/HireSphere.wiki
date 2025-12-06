@@ -5,6 +5,15 @@
 **Fim:** 31/01/2026  
 
 ---
+### 🧪 Testes e Garantia de Qualidade
+- **End-to-End (E2E):** simular usuário navegando (login → candidatura → feedback).
+- **Performance:** medir tempo de resposta em buscas de vagas.
+- **Ferramentas:** Cypress/Playwright, k6.
+- **Checklist:**
+  - Testar sistema de notificações.
+  - Testar mensagens diretas entre usuários e empresas.
+  - Validar cache e otimização de consultas.
+
 
 ## 📋 Checklist de Sub-issues
 
